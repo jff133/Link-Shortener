@@ -1,0 +1,10 @@
+### Сократить ссылку
+POST http://localhost:8080/shorten
+Content-Type: application/json
+
+{
+  "url": "https://google.com"
+}
+
+### Получить оригинал
+GET http://localhost:8080/8MWWQ6k4hx
